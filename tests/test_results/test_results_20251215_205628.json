@@ -1,0 +1,219 @@
+{
+  "analyzer": {
+    "accuracy": 90.0,
+    "total_tests": 10,
+    "correct": 9,
+    "details": [
+      {
+        "task": "В треугольнике ABC угол C равен 90°, AC = 8, BC = ...",
+        "expected_type": "геометрия",
+        "predicted_type": "геометрия",
+        "is_correct": true,
+        "response_time": 0.99
+      },
+      {
+        "task": "Решите уравнение: 2x^2 - 5x + 2 = 0...",
+        "expected_type": "алгебра",
+        "predicted_type": "алгебра",
+        "is_correct": true,
+        "response_time": 0.81
+      },
+      {
+        "task": "Найдите производную функции f(x) = 3x^4 - 2x^3 + x...",
+        "expected_type": "математический анализ",
+        "predicted_type": "математический анализ",
+        "is_correct": true,
+        "response_time": 2.25
+      },
+      {
+        "task": "В ящике 5 красных и 3 синих шара. Какова вероятнос...",
+        "expected_type": "теория вероятностей",
+        "predicted_type": "теория вероятностей",
+        "is_correct": true,
+        "response_time": 1.84
+      },
+      {
+        "task": "Вычислите интеграл: ∫(2x + 3) dx от 0 до 1...",
+        "expected_type": "математический анализ",
+        "predicted_type": "математический анализ",
+        "is_correct": true,
+        "response_time": 1.07
+      },
+      {
+        "task": "Докажите, что сумма углов треугольника равна 180°...",
+        "expected_type": "геометрия",
+        "predicted_type": "геометрия",
+        "is_correct": true,
+        "response_time": 1.49
+      },
+      {
+        "task": "Решите систему уравнений: {2x + y = 5, x - y = 1}...",
+        "expected_type": "алгебра",
+        "predicted_type": "алгебра",
+        "is_correct": true,
+        "response_time": 1.13
+      },
+      {
+        "task": "Найдите площадь круга с радиусом 5 см...",
+        "expected_type": "геометрия",
+        "predicted_type": "геометрия",
+        "is_correct": true,
+        "response_time": 1.02
+      },
+      {
+        "task": "Сколько существует различных перестановок букв в с...",
+        "expected_type": "теория вероятностей",
+        "predicted_type": "общая математика",
+        "is_correct": false,
+        "response_time": 1.23
+      },
+      {
+        "task": "Найдите предел: lim(x→0) (sin x)/x...",
+        "expected_type": "математический анализ",
+        "predicted_type": "математический анализ",
+        "is_correct": true,
+        "response_time": 1.24
+      }
+    ]
+  },
+  "generator": {
+    "avg_quality": 4.25,
+    "total_tests": 2,
+    "quality_scores": [
+      4.0,
+      4.5
+    ],
+    "details": [
+      {
+        "original_task": "Найдите площадь треугольника со сторонами 5, 6 и 7...",
+        "generated_count": 2,
+        "quality_score": 4.0,
+        "response_time": 1.27,
+        "generated_examples": [
+          "Найдите площадь треугольника со сторонами 8, 9 и 10 см.",
+          "Определите площадь треугольника, стороны которого равны 4, 5 и 6 дм"
+        ]
+      },
+      {
+        "original_task": "Решите уравнение: 2x + 5 = 13...",
+        "generated_count": 2,
+        "quality_score": 4.5,
+        "response_time": 0.56,
+        "generated_examples": [
+          "Решите уравнение: 4y - 7 = 9",
+          "Найдите значение переменной z, удовлетворяющее уравнению: 6z + 8 = 26"
+        ]
+      }
+    ]
+  },
+  "solver": {
+    "accuracy": 70.0,
+    "total_tests": 10,
+    "correct": 7,
+    "details": [
+      {
+        "task": "Чему равно 15 + 27?...",
+        "expected_answer": "42",
+        "actual_answer": "42",
+        "is_correct": true,
+        "response_time": 4.96,
+        "success": true
+      },
+      {
+        "task": "Решите уравнение: 3x - 7 = 8...",
+        "expected_answer": "5",
+        "actual_answer": "5",
+        "is_correct": true,
+        "response_time": 16.03,
+        "success": true
+      },
+      {
+        "task": "Площадь прямоугольника 24 см², ширина 4 см. Найдит...",
+        "expected_answer": "6",
+        "actual_answer": "6",
+        "is_correct": true,
+        "response_time": 33.26,
+        "success": true
+      },
+      {
+        "task": "Найдите 20% от 150...",
+        "expected_answer": "30",
+        "actual_answer": "30",
+        "is_correct": true,
+        "response_time": 7.45,
+        "success": true
+      },
+      {
+        "task": "Решите квадратное уравнение: x^2 - 5x + 6 = 0...",
+        "expected_answer": "2,3",
+        "actual_answer": "3",
+        "is_correct": false,
+        "response_time": 7.98,
+        "success": true
+      },
+      {
+        "task": "В равнобедренном треугольнике основание 10 см, бок...",
+        "expected_answer": "60",
+        "actual_answer": "60",
+        "is_correct": true,
+        "response_time": 10.24,
+        "success": true
+      },
+      {
+        "task": "Вычислите: log₂(16)...",
+        "expected_answer": "4",
+        "actual_answer": "4",
+        "is_correct": true,
+        "response_time": 6.15,
+        "success": true
+      },
+      {
+        "task": "Найдите производную: f(x) = x³ + 2x² - x + 1...",
+        "expected_answer": "3x^2+4x-1",
+        "actual_answer": "1",
+        "is_correct": false,
+        "response_time": 8.42,
+        "success": true
+      },
+      {
+        "task": "Интеграл ∫(3x² + 2x) dx от 0 до 2...",
+        "expected_answer": "12",
+        "actual_answer": "12",
+        "is_correct": true,
+        "response_time": 35.61,
+        "success": true
+      },
+      {
+        "task": "Вероятность выпадения орла при подбрасывании монет...",
+        "expected_answer": "0.5",
+        "actual_answer": "2",
+        "is_correct": false,
+        "response_time": 5.12,
+        "success": true
+      }
+    ]
+  },
+  "memory": {
+    "success_rate": 100.0,
+    "details": [
+      {
+        "test": "record_task_attempt",
+        "success": true,
+        "user_id": 99999
+      },
+      {
+        "test": "get_user_statistics",
+        "success": true,
+        "total_tasks": 1
+      },
+      {
+        "test": "get_last_task",
+        "success": true
+      }
+    ]
+  },
+  "difficulty": {
+    "accuracy": 0.0,
+    "details": []
+  }
+}

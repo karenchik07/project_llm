@@ -1,0 +1,257 @@
+[
+  {
+    "task": "Сколько будет 25 × 4?",
+    "expected_answer": "100",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Решите уравнение: x + 7 = 15",
+    "expected_answer": "8",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Площадь квадрата 64 см². Найдите сторону.",
+    "expected_answer": "8",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Найдите 15% от 200",
+    "expected_answer": "30",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Вычислите: 3² + 4²",
+    "expected_answer": "25",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Решите уравнение: 2x - 5 = 11",
+    "expected_answer": "8",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Периметр прямоугольника 30 см, длина 10 см. Найдите ширину.",
+    "expected_answer": "5",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Найдите 0.2 от 50",
+    "expected_answer": "10",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Вычислите: √144",
+    "expected_answer": "12",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Решите: 5x = 45",
+    "expected_answer": "9",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Объем куба 27 см³. Найдите ребро.",
+    "expected_answer": "3",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "25% от какого числа равно 15?",
+    "expected_answer": "60",
+    "difficulty": "средний"
+  },
+  {
+    "task": "Решите уравнение: x² - 9 = 0",
+    "expected_answer": "3,-3",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "В прямоугольном треугольнике катеты 3 и 4 см. Найдите гипотенузу.",
+    "expected_answer": "5",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Вычислите: 0.3 × 0.4",
+    "expected_answer": "0.12",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Решите систему: {x + y = 10, x - y = 2}",
+    "expected_answer": "6,4",
+    "difficulty": "средний"
+  },
+  {
+    "task": "Площадь круга с радиусом 7 см (π≈3.14)",
+    "expected_answer": "153.86",
+    "difficulty": "средний"
+  },
+  {
+    "task": "Найдите НОД чисел 24 и 36",
+    "expected_answer": "12",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Решите уравнение: 3(x - 4) = 15",
+    "expected_answer": "9",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Длина окружности радиусом 10 см (π≈3.14)",
+    "expected_answer": "62.8",
+    "difficulty": "средний"
+  },
+  {
+    "task": "Вычислите: 2³ × 3²",
+    "expected_answer": "72",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Решите квадратное уравнение: x² - 5x + 6 = 0",
+    "expected_answer": "2,3",
+    "difficulty": "средний"
+  },
+  {
+    "task": "В равнобедренном треугольнике основание 12 см, боковая сторона 10 см. Найдите высоту.",
+    "expected_answer": "8",
+    "difficulty": "средний"
+  },
+  {
+    "task": "Найдите 150% от 80",
+    "expected_answer": "120",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Вычислите: log₂(32)",
+    "expected_answer": "5",
+    "difficulty": "средний"
+  },
+  {
+    "task": "Решите уравнение: |x| = 7",
+    "expected_answer": "7,-7",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Объем цилиндра с радиусом 3 см и высотой 5 см (π≈3.14)",
+    "expected_answer": "141.3",
+    "difficulty": "средний"
+  },
+  {
+    "task": "Найдите НОК чисел 12 и 18",
+    "expected_answer": "36",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Решите уравнение: 4x + 7 = 2x + 15",
+    "expected_answer": "4",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Площадь поверхности куба с ребром 4 см",
+    "expected_answer": "96",
+    "difficulty": "средний"
+  },
+  {
+    "task": "Вычислите: sin(30°)",
+    "expected_answer": "0.5",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Решите уравнение: x³ = 27",
+    "expected_answer": "3",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "В треугольнике стороны 5, 12, 13 см. Докажите, что он прямоугольный.",
+    "expected_answer": "5^2+12^2=13^2",
+    "difficulty": "средний"
+  },
+  {
+    "task": "Найдите производную: f(x) = 3x² + 2x - 1",
+    "expected_answer": "6x+2",
+    "difficulty": "средний"
+  },
+  {
+    "task": "Решите неравенство: 2x - 6 < 10",
+    "expected_answer": "x<8",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Диагональ квадрата 10√2 см. Найдите сторону.",
+    "expected_answer": "10",
+    "difficulty": "средний"
+  },
+  {
+    "task": "Вычислите: cos(60°)",
+    "expected_answer": "0.5",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Решите уравнение: √x = 9",
+    "expected_answer": "81",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "В геометрической прогрессии b₁ = 3, q = 2. Найдите b₅.",
+    "expected_answer": "48",
+    "difficulty": "средний"
+  },
+  {
+    "task": "Интеграл ∫(3x²) dx",
+    "expected_answer": "x^3+C",
+    "difficulty": "средний"
+  },
+  {
+    "task": "Решите уравнение: 2^(x-1) = 16",
+    "expected_answer": "5",
+    "difficulty": "средний"
+  },
+  {
+    "task": "Объем конуса радиусом 6 см, высотой 8 см (π≈3.14)",
+    "expected_answer": "301.44",
+    "difficulty": "средний"
+  },
+  {
+    "task": "Найдите предел: lim(x→0) sin(x)/x",
+    "expected_answer": "1",
+    "difficulty": "сложный"
+  },
+  {
+    "task": "Решите систему: {2x + y = 5, 3x - y = 0}",
+    "expected_answer": "1,3",
+    "difficulty": "средний"
+  },
+  {
+    "task": "Площадь треугольника со сторонами 13, 14, 15 см (формула Герона)",
+    "expected_answer": "84",
+    "difficulty": "сложный"
+  },
+  {
+    "task": "Вероятность выпадения числа больше 4 на игральной кости",
+    "expected_answer": "0.333",
+    "difficulty": "легкий"
+  },
+  {
+    "task": "Решите уравнение: ln(x) = 1",
+    "expected_answer": "e",
+    "difficulty": "средний"
+  },
+  {
+    "task": "Длина вектора (3, 4)",
+    "expected_answer": "5",
+    "difficulty": "средний"
+  },
+  {
+    "task": "Найдите производную: f(x) = e^(2x)",
+    "expected_answer": "2e^(2x)",
+    "difficulty": "средний"
+  },
+  {
+    "task": "Сколько различных пятизначных чисел можно составить из цифр 1,2,3,4,5 без повторений?",
+    "expected_answer": "120",
+    "difficulty": "средний"
+  },
+  {
+    "task": "Решите уравнение: x² + 2x + 1 = 0",
+    "expected_answer": "-1",
+    "difficulty": "легкий"
+  }
+]

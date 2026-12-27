@@ -1,0 +1,1069 @@
+{
+  "analyzer": {
+    "accuracy": 88.0,
+    "total_tests": 50,
+    "correct": 44,
+    "details": [
+      {
+        "task": "В прямоугольном треугольнике катеты равны 6 и 8 см...",
+        "expected_type": "геометрия",
+        "predicted_type": "геометрия",
+        "is_correct": true,
+        "response_time": 1.14
+      },
+      {
+        "task": "Решите неравенство: x^2 - 4x + 3 > 0...",
+        "expected_type": "алгебра",
+        "predicted_type": "алгебра",
+        "is_correct": true,
+        "response_time": 0.92
+      },
+      {
+        "task": "Найдите производную функции f(x) = e^x * sin(x)...",
+        "expected_type": "математический анализ",
+        "predicted_type": "математический анализ",
+        "is_correct": true,
+        "response_time": 0.92
+      },
+      {
+        "task": "Брошены две игральные кости. Найдите вероятность т...",
+        "expected_type": "теория вероятностей",
+        "predicted_type": "теория вероятностей",
+        "is_correct": true,
+        "response_time": 0.82
+      },
+      {
+        "task": "Вычислите интеграл: ∫(x^2 + 3x + 2) dx...",
+        "expected_type": "математический анализ",
+        "predicted_type": "математический анализ",
+        "is_correct": true,
+        "response_time": 0.88
+      },
+      {
+        "task": "В правильной треугольной пирамиде сторона основани...",
+        "expected_type": "геометрия",
+        "predicted_type": "геометрия",
+        "is_correct": true,
+        "response_time": 0.96
+      },
+      {
+        "task": "Решите систему: {2x + 3y = 7, x - y = 1}...",
+        "expected_type": "алгебра",
+        "predicted_type": "алгебра",
+        "is_correct": true,
+        "response_time": 0.94
+      },
+      {
+        "task": "Найдите область определения функции: y = √(x - 3)...",
+        "expected_type": "алгебра",
+        "predicted_type": "математический анализ",
+        "is_correct": false,
+        "response_time": 0.73
+      },
+      {
+        "task": "Сколько трехзначных чисел можно составить из цифр ...",
+        "expected_type": "теория вероятностей",
+        "predicted_type": "общая математика",
+        "is_correct": false,
+        "response_time": 0.89
+      },
+      {
+        "task": "Найдите тангенс угла наклона касательной к графику...",
+        "expected_type": "математический анализ",
+        "predicted_type": "математический анализ",
+        "is_correct": true,
+        "response_time": 0.92
+      },
+      {
+        "task": "В параллелограмме ABCD сторона AB = 5 см, AD = 8 с...",
+        "expected_type": "геометрия",
+        "predicted_type": "геометрия",
+        "is_correct": true,
+        "response_time": 0.92
+      },
+      {
+        "task": "Упростите выражение: (a^2 - b^2)/(a - b)...",
+        "expected_type": "алгебра",
+        "predicted_type": "алгебра",
+        "is_correct": true,
+        "response_time": 0.82
+      },
+      {
+        "task": "Найдите предел: lim(x→∞) (3x^2 + 2x)/(x^2 + 1)...",
+        "expected_type": "математический анализ",
+        "predicted_type": "математический анализ",
+        "is_correct": true,
+        "response_time": 0.92
+      },
+      {
+        "task": "В урне 4 белых и 6 черных шаров. Наудачу вынимают ...",
+        "expected_type": "теория вероятностей",
+        "predicted_type": "теория вероятностей",
+        "is_correct": true,
+        "response_time": 0.82
+      },
+      {
+        "task": "Найдите объем шара радиусом 10 см....",
+        "expected_type": "геометрия",
+        "predicted_type": "геометрия",
+        "is_correct": true,
+        "response_time": 0.72
+      },
+      {
+        "task": "Решите логарифмическое уравнение: log₂(x + 3) = 4...",
+        "expected_type": "алгебра",
+        "predicted_type": "алгебра",
+        "is_correct": true,
+        "response_time": 0.92
+      },
+      {
+        "task": "Найдите первообразную функции f(x) = cos(2x)...",
+        "expected_type": "математический анализ",
+        "predicted_type": "математический анализ",
+        "is_correct": true,
+        "response_time": 0.92
+      },
+      {
+        "task": "В треугольнике ABC угол A = 40°, угол B = 60°. Най...",
+        "expected_type": "геометрия",
+        "predicted_type": "геометрия",
+        "is_correct": true,
+        "response_time": 0.85
+      },
+      {
+        "task": "Решите уравнение: |x - 3| = 5...",
+        "expected_type": "алгебра",
+        "predicted_type": "алгебра",
+        "is_correct": true,
+        "response_time": 1.1
+      },
+      {
+        "task": "Монету бросают 3 раза. Найдите вероятность выпаден...",
+        "expected_type": "теория вероятностей",
+        "predicted_type": "теория вероятностей",
+        "is_correct": true,
+        "response_time": 1.02
+      },
+      {
+        "task": "Найдите площадь фигуры, ограниченной линиями y = x...",
+        "expected_type": "математический анализ",
+        "predicted_type": "математический анализ",
+        "is_correct": true,
+        "response_time": 1.03
+      },
+      {
+        "task": "В цилиндре радиус основания 4 см, высота 10 см. На...",
+        "expected_type": "геометрия",
+        "predicted_type": "геометрия",
+        "is_correct": true,
+        "response_time": 0.82
+      },
+      {
+        "task": "Решите показательное уравнение: 2^x = 32...",
+        "expected_type": "алгебра",
+        "predicted_type": "алгебра",
+        "is_correct": true,
+        "response_time": 1.02
+      },
+      {
+        "task": "Найдите производную сложной функции: y = ln(x^2 + ...",
+        "expected_type": "математический анализ",
+        "predicted_type": "математический анализ",
+        "is_correct": true,
+        "response_time": 1.13
+      },
+      {
+        "task": "Из колоды в 36 карт вынимают одну карту. Найдите в...",
+        "expected_type": "теория вероятностей",
+        "predicted_type": "теория вероятностей",
+        "is_correct": true,
+        "response_time": 0.92
+      },
+      {
+        "task": "В трапеции основания равны 6 и 10 см, высота 4 см....",
+        "expected_type": "геометрия",
+        "predicted_type": "геометрия",
+        "is_correct": true,
+        "response_time": 0.82
+      },
+      {
+        "task": "Решите уравнение: sin(x) = 0.5 на отрезке [0, 2π]...",
+        "expected_type": "алгебра",
+        "predicted_type": "математический анализ",
+        "is_correct": false,
+        "response_time": 1.02
+      },
+      {
+        "task": "Найдите наибольшее значение функции y = -x^2 + 4x ...",
+        "expected_type": "математический анализ",
+        "predicted_type": "алгебра",
+        "is_correct": false,
+        "response_time": 0.92
+      },
+      {
+        "task": "Брошены три монеты. Найдите вероятность того, что ...",
+        "expected_type": "теория вероятностей",
+        "predicted_type": "теория вероятностей",
+        "is_correct": true,
+        "response_time": 0.77
+      },
+      {
+        "task": "В кубе ABCDA1B1C1D1 найдите угол между прямыми A1B...",
+        "expected_type": "геометрия",
+        "predicted_type": "геометрия",
+        "is_correct": true,
+        "response_time": 0.97
+      },
+      {
+        "task": "Решите уравнение: 3^(x+1) = 27...",
+        "expected_type": "алгебра",
+        "predicted_type": "алгебра",
+        "is_correct": true,
+        "response_time": 1.33
+      },
+      {
+        "task": "Вычислите определенный интеграл: ∫(от 0 до 1) (2x ...",
+        "expected_type": "математический анализ",
+        "predicted_type": "математический анализ",
+        "is_correct": true,
+        "response_time": 0.92
+      },
+      {
+        "task": "В лотерее 100 билетов, из них 10 выигрышных. Купле...",
+        "expected_type": "теория вероятностей",
+        "predicted_type": "теория вероятностей",
+        "is_correct": true,
+        "response_time": 0.82
+      },
+      {
+        "task": "Найдите расстояние от точки (1, 2) до прямой 3x + ...",
+        "expected_type": "геометрия",
+        "predicted_type": "алгебра",
+        "is_correct": false,
+        "response_time": 0.82
+      },
+      {
+        "task": "Решите неравенство: (x - 2)/(x + 3) > 0...",
+        "expected_type": "алгебра",
+        "predicted_type": "алгебра",
+        "is_correct": true,
+        "response_time": 1.02
+      },
+      {
+        "task": "Найдите уравнение касательной к графику y = x^3 в ...",
+        "expected_type": "математический анализ",
+        "predicted_type": "математический анализ",
+        "is_correct": true,
+        "response_time": 0.92
+      },
+      {
+        "task": "В группе 20 студентов, из них 8 отличников. Наудач...",
+        "expected_type": "теория вероятностей",
+        "predicted_type": "теория вероятностей",
+        "is_correct": true,
+        "response_time": 0.92
+      },
+      {
+        "task": "В конусе радиус основания 6 см, образующая 10 см. ...",
+        "expected_type": "геометрия",
+        "predicted_type": "геометрия",
+        "is_correct": true,
+        "response_time": 0.92
+      },
+      {
+        "task": "Решите уравнение: log₃(x) + log₃(x - 2) = 1...",
+        "expected_type": "алгебра",
+        "predicted_type": "алгебра",
+        "is_correct": true,
+        "response_time": 1.13
+      },
+      {
+        "task": "Найдите точку минимума функции y = x^3 - 3x^2 + 2...",
+        "expected_type": "математический анализ",
+        "predicted_type": "математический анализ",
+        "is_correct": true,
+        "response_time": 1.02
+      },
+      {
+        "task": "Игральную кость бросают два раза. Найдите вероятно...",
+        "expected_type": "теория вероятностей",
+        "predicted_type": "теория вероятностей",
+        "is_correct": true,
+        "response_time": 0.82
+      },
+      {
+        "task": "В прямоугольном параллелепипеде измерения равны 3,...",
+        "expected_type": "геометрия",
+        "predicted_type": "геометрия",
+        "is_correct": true,
+        "response_time": 1.03
+      },
+      {
+        "task": "Решите систему уравнений: {x^2 + y^2 = 25, x + y =...",
+        "expected_type": "алгебра",
+        "predicted_type": "алгебра",
+        "is_correct": true,
+        "response_time": 1.19
+      },
+      {
+        "task": "Найдите производную функции, заданной параметричес...",
+        "expected_type": "математический анализ",
+        "predicted_type": "математический анализ",
+        "is_correct": true,
+        "response_time": 0.88
+      },
+      {
+        "task": "Вероятность попадания в цель при одном выстреле ра...",
+        "expected_type": "теория вероятностей",
+        "predicted_type": "теория вероятностей",
+        "is_correct": true,
+        "response_time": 0.89
+      },
+      {
+        "task": "В правильной четырехугольной пирамиде сторона осно...",
+        "expected_type": "геометрия",
+        "predicted_type": "геометрия",
+        "is_correct": true,
+        "response_time": 0.92
+      },
+      {
+        "task": "Решите уравнение: √(x + 5) = x - 1...",
+        "expected_type": "алгебра",
+        "predicted_type": "алгебра",
+        "is_correct": true,
+        "response_time": 0.83
+      },
+      {
+        "task": "Вычислите несобственный интеграл: ∫(от 1 до ∞) (1/...",
+        "expected_type": "математический анализ",
+        "predicted_type": "математический анализ",
+        "is_correct": true,
+        "response_time": 1.11
+      },
+      {
+        "task": "Среди 25 учеников класса нужно выбрать старосту и ...",
+        "expected_type": "теория вероятностей",
+        "predicted_type": "общая математика",
+        "is_correct": false,
+        "response_time": 0.82
+      },
+      {
+        "task": "Найдите площадь ромба со стороной 5 см и углом 60°...",
+        "expected_type": "геометрия",
+        "predicted_type": "геометрия",
+        "is_correct": true,
+        "response_time": 1.13
+      }
+    ]
+  },
+  "generator": {
+    "avg_quality": 4.18,
+    "total_tests": 30,
+    "quality_scores": [
+      4.0,
+      4.5,
+      4.5,
+      4.0,
+      4.5,
+      4.0,
+      4.5,
+      4.0,
+      3.5,
+      4.5,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.5,
+      4.0,
+      4.0,
+      4.5,
+      4.0,
+      4.5,
+      4.0,
+      3.5,
+      4.0,
+      4.5,
+      4.5,
+      4.5,
+      4.5,
+      4.0,
+      4.0,
+      4.5
+    ],
+    "details": [
+      {
+        "original_task": "В прямоугольном треугольнике катеты равны 6 и 8. Н...",
+        "generated_count": 2,
+        "quality_score": 4.0,
+        "response_time": 1.03,
+        "generated_examples": [
+          "В прямоугольном треугольнике один катет равен 7, второй — 9. Найдите длину гипотенузы.",
+          "Катеты прямоугольного треугольника имеют длины 5 и 12. Вычислите длину гипотенузы."
+        ]
+      },
+      {
+        "original_task": "Решите квадратное уравнение: x² - 5x + 6 = 0...",
+        "generated_count": 2,
+        "quality_score": 4.5,
+        "response_time": 0.72,
+        "generated_examples": [
+          "Решите квадратное уравнение: x^2 - 8x + 12 = 0",
+          "Найдите корни уравнения: y^2 - 7y + 10 = 0"
+        ]
+      },
+      {
+        "original_task": "Найдите производную функции f(x) = 3x² + 2x - 1...",
+        "generated_count": 2,
+        "quality_score": 4.5,
+        "response_time": 0.56,
+        "generated_examples": [
+          "Найти производную функции f(x)=7x^3-4x+9",
+          "Вычислить производную функции y=5x^2-6x-8"
+        ]
+      },
+      {
+        "original_task": "В ящике 4 белых и 6 черных шаров. Найдите вероятно...",
+        "generated_count": 2,
+        "quality_score": 4.0,
+        "response_time": 0.73,
+        "generated_examples": [
+          "В коробке лежат 7 синих и 9 красных карандашей. Какова вероятность случайно выбрать синий карандаш?",
+          "В магазине продаются 8 больших и 12 маленьких пакетов молока. Покупатель берет один пакет наугад. Найдите вероятность вытащить большой пакет."
+        ]
+      },
+      {
+        "original_task": "Площадь прямоугольника 24 см², ширина 3 см. Найдит...",
+        "generated_count": 2,
+        "quality_score": 4.5,
+        "response_time": 1.04,
+        "generated_examples": [
+          "Площадь прямоугольного треугольника равна 36 дм^2, катет, прилежащий к прямому углу, равен 9 дм. Найти второй катет.",
+          "Периметр прямоугольной трапеции равен 48 м, меньшее основание равно 7 м, высота — 4 м. Найдите большее основание."
+        ]
+      },
+      {
+        "original_task": "Решите систему уравнений: {2x + y = 7, x - y = 2}...",
+        "generated_count": 2,
+        "quality_score": 4.0,
+        "response_time": 1.23,
+        "generated_examples": [
+          "Решите систему уравнений: \\left\\{",
+          "Найдите решение системы уравнений: \\left\\{"
+        ]
+      },
+      {
+        "original_task": "Вычислите интеграл: ∫(2x + 3) dx...",
+        "generated_count": 2,
+        "quality_score": 4.5,
+        "response_time": 0.92,
+        "generated_examples": [
+          "Вычислить интеграл:  \\int (4x - 7) \\, dx",
+          "Найти значение интеграла:  \\int (-3x + 8) \\, dx"
+        ]
+      },
+      {
+        "original_task": "Монету бросают 2 раза. Найдите вероятность выпаден...",
+        "generated_count": 2,
+        "quality_score": 4.0,
+        "response_time": 0.91,
+        "generated_examples": [
+          "Монету бросают три раза подряд. Какова вероятность трёхкратного выпадения решки?",
+          "Два игрока одновременно подбрасывают кубики. Найдите вероятность того, что оба выпавших значения будут чётными числами от 2 до 6 включительно."
+        ]
+      },
+      {
+        "original_task": "Объем куба 64 см³. Найдите ребро куба....",
+        "generated_count": 2,
+        "quality_score": 3.5,
+        "response_time": 1.23,
+        "generated_examples": [
+          "Объем прямоугольного параллелепипеда равен 80 дм^3. Найдите сторону основания (ребро нижнего квадрата), если высота фигуры равна 5 дм.",
+          "Куб имеет объём 729 мм^3. Определите длину ребра куба."
+        ]
+      },
+      {
+        "original_task": "Решите логарифмическое уравнение: log₂(x) = 3...",
+        "generated_count": 2,
+        "quality_score": 4.5,
+        "response_time": 0.82,
+        "generated_examples": [
+          "Решите уравнение:  \\log_{3}x = 4",
+          "Найдите корень уравнения:  \\log_{5}y = 2"
+        ]
+      },
+      {
+        "original_task": "Найдите предел: lim(x→2) (x² - 4)/(x - 2)...",
+        "generated_count": 2,
+        "quality_score": 4.0,
+        "response_time": 1.03,
+        "generated_examples": [
+          "\\lim_{x\\to-3}\\frac{x^2+6x+9}{x+3}",
+          "\\lim_{x\\to 5}\\frac{x^2-25}{x-5}"
+        ]
+      },
+      {
+        "original_task": "Из колоды 36 карт вынимают одну. Найдите вероятнос...",
+        "generated_count": 2,
+        "quality_score": 4.0,
+        "response_time": 0.82,
+        "generated_examples": [
+          "Из стандартной колоды в 52 карты выбирают случайную карту. Какова вероятность вытянуть бубновую масть?",
+          "Из колоды в 54 игральные карты (обычные + джокер) вытаскивают одну карту. Определите вероятность получить пиковую масть."
+        ]
+      },
+      {
+        "original_task": "В параллелограмме стороны 5 и 8 см, угол между ним...",
+        "generated_count": 2,
+        "quality_score": 4.0,
+        "response_time": 0.95,
+        "generated_examples": [
+          "В параллелограмме стороны равны 7 и 9 см, угол между ними составляет 45°; найдите площадь фигуры.",
+          "Параллелограмм имеет стороны длиной 6 и 10 см, угол между сторонами равен 120°, определите площадь параллелограмма."
+        ]
+      },
+      {
+        "original_task": "Решите неравенство: 3x - 7 > 5...",
+        "generated_count": 2,
+        "quality_score": 4.0,
+        "response_time": 0.55,
+        "generated_examples": [
+          "Решите неравенство: 6x + 8 < 14",
+          "Решите неравенство: 2y - 9 > 3"
+        ]
+      },
+      {
+        "original_task": "Найдите производную сложной функции: y = sin(2x)...",
+        "generated_count": 2,
+        "quality_score": 4.5,
+        "response_time": 0.72,
+        "generated_examples": [
+          "Найти производную сложной функции: y=\\cos^2 (3x+5)",
+          "Определите производную сложной функции: z= \\arcsin\\left(\\frac{x}{4}\\right)"
+        ]
+      },
+      {
+        "original_task": "Брошены две игральные кости. Найдите вероятность т...",
+        "generated_count": 2,
+        "quality_score": 4.0,
+        "response_time": 0.71,
+        "generated_examples": [
+          "Брошены две игральные кости. Какова вероятность того, что произведение выпавших чисел равно 9?",
+          "Игральную кость бросили дважды. Найдите вероятность того, что разность выпавших чисел составляет ровно 3."
+        ]
+      },
+      {
+        "original_task": "В правильной четырехугольной пирамиде сторона осно...",
+        "generated_count": 2,
+        "quality_score": 4.0,
+        "response_time": 1.36,
+        "generated_examples": [
+          "В правильной треугольной пирамиде сторона основания равна 8 см, высота пирамиды — 3 см. Найдите объем пирамиды.",
+          "Высота правильной шестиугольной пирамиды составляет 5 см, длина стороны основания равна 7 см. Определите объем фигуры."
+        ]
+      },
+      {
+        "original_task": "Решите уравнение: 2^(x+1) = 16...",
+        "generated_count": 2,
+        "quality_score": 4.5,
+        "response_time": 0.82,
+        "generated_examples": [
+          "Решите уравнение: 3^{x-2}=81",
+          "Найдите значение x, удовлетворяющее уравнению: 5^{x+3}=125"
+        ]
+      },
+      {
+        "original_task": "Вычислите определенный интеграл: ∫(от 0 до 1) x² d...",
+        "generated_count": 2,
+        "quality_score": 4.0,
+        "response_time": 0.96,
+        "generated_examples": [
+          "Найдите значение определенного интеграла:",
+          "\\int_{0}^{2} (x+1)^3\\,dx"
+        ]
+      },
+      {
+        "original_task": "В урне 3 красных и 7 синих шаров. Вынимают 2 шара....",
+        "generated_count": 2,
+        "quality_score": 4.5,
+        "response_time": 0.82,
+        "generated_examples": [
+          "В ящике лежат 6 черных и 9 белых кубиков. Извлечены два кубика подряд. Найти вероятность того, что оба черные.",
+          "В коробке находятся 8 больших и 5 маленьких мячей. Наугад берут два мяча. Какова вероятность того, что оба — маленькие?"
+        ]
+      },
+      {
+        "original_task": "Найдите расстояние между точками A(1, 2) и B(4, 6)...",
+        "generated_count": 2,
+        "quality_score": 4.0,
+        "response_time": 0.82,
+        "generated_examples": [
+          "Найдите расстояние между точками M(-3, 7) и N(2, 9).",
+          "Определите длину отрезка, соединяющего точки P(5, -1) и Q(8, 3)."
+        ]
+      },
+      {
+        "original_task": "Решите уравнение с модулем: |x - 3| = 7...",
+        "generated_count": 2,
+        "quality_score": 3.5,
+        "response_time": 0.62,
+        "generated_examples": [
+          "|2x + 4| = 6",
+          "|x^2 - 9| = 8"
+        ]
+      },
+      {
+        "original_task": "Найдите наибольшее и наименьшее значение функции y...",
+        "generated_count": 2,
+        "quality_score": 4.0,
+        "response_time": 0.71,
+        "generated_examples": [
+          "Найдите наибольшее и наименьшее значения функции y=2x^2-3 на отрезке [0, 3].",
+          "Определите максимальное и минимальное значение функции y=\\frac{x^2}{4}-x+1 на отрезке [1, 5]."
+        ]
+      },
+      {
+        "original_task": "В группе 25 студентов, 10 девушек. Выбирают 3 чело...",
+        "generated_count": 2,
+        "quality_score": 4.5,
+        "response_time": 1.19,
+        "generated_examples": [
+          "В спортивной секции занимаются 36 детей, среди которых 9 мальчиков. Тренер выбирает случайным образом команду из трёх человек. Какова вероятность, что вся команда будет состоять исключительно из девочек?",
+          "Из колоды карт (всего 36 карт: валеты, дамы, короли и тузы четырёх мастей) выбирают случайно три карты. Найти вероятность того, что выбранные карты — дамы одной масти."
+        ]
+      },
+      {
+        "original_task": "В конусе радиус основания 5 см, высота 12 см. Найд...",
+        "generated_count": 2,
+        "quality_score": 4.5,
+        "response_time": 0.92,
+        "generated_examples": [
+          "В конусе радиус основания равен 6 см, высота — 8 см. Найти длину образующей.",
+          "Радиус основания конуса составляет 7 см, высота равна 9 см. Вычислите длину образующей."
+        ]
+      },
+      {
+        "original_task": "Решите уравнение: √(x + 4) = 3...",
+        "generated_count": 2,
+        "quality_score": 4.5,
+        "response_time": 0.91,
+        "generated_examples": [
+          "Решите уравнение: √(2x − 9) = 4",
+          "Найдите корни уравнения: √(x^2 − 7) = 2"
+        ]
+      },
+      {
+        "original_task": "Найдите производную: f(x) = ln(x² + 1)...",
+        "generated_count": 2,
+        "quality_score": 4.5,
+        "response_time": 0.9,
+        "generated_examples": [
+          "Найти производную функции:",
+          "Найдите производную функции:"
+        ]
+      },
+      {
+        "original_task": "Игральную кость бросают 3 раза. Найдите вероятност...",
+        "generated_count": 2,
+        "quality_score": 4.0,
+        "response_time": 0.81,
+        "generated_examples": [
+          "Игральную кость бросают 4 раза. Найдите вероятность, что число **5** появится хотя бы один раз.",
+          "Монету подбрасывают 5 раз. Какова вероятность, что герб выпадет хотя бы два раза?"
+        ]
+      },
+      {
+        "original_task": "В треугольнике ABC угол A = 50°, угол B = 70°. Най...",
+        "generated_count": 2,
+        "quality_score": 4.0,
+        "response_time": 0.82,
+        "generated_examples": [
+          "В треугольнике KLM угол K = 60°, угол L = 80°. Найдите угол M.",
+          "В треугольнике DEF угол D = 45°, угол E = 65°. Найдите угол F."
+        ]
+      },
+      {
+        "original_task": "Решите уравнение: x/(x-1) = 2...",
+        "generated_count": 2,
+        "quality_score": 4.5,
+        "response_time": 0.82,
+        "generated_examples": [
+          "Найдите корень уравнения: y/ (y+2) = 3",
+          "Решите уравнение: z / (z-3) = 4"
+        ]
+      }
+    ]
+  },
+  "solver": {
+    "accuracy": 70.0,
+    "total_tests": 40,
+    "correct": 28,
+    "details": [
+      {
+        "task": "Сколько будет 25 × 4?...",
+        "expected_answer": "100",
+        "actual_answer": "100",
+        "is_correct": true,
+        "response_time": 5.94,
+        "success": true
+      },
+      {
+        "task": "Решите уравнение: x + 7 = 15...",
+        "expected_answer": "8",
+        "actual_answer": "8",
+        "is_correct": true,
+        "response_time": 4.2,
+        "success": true
+      },
+      {
+        "task": "Площадь квадрата 64 см². Найдите сторону....",
+        "expected_answer": "8",
+        "actual_answer": "8",
+        "is_correct": true,
+        "response_time": 4.61,
+        "success": true
+      },
+      {
+        "task": "Найдите 15% от 200...",
+        "expected_answer": "30",
+        "actual_answer": "30",
+        "is_correct": true,
+        "response_time": 4.71,
+        "success": true
+      },
+      {
+        "task": "Вычислите: 3² + 4²...",
+        "expected_answer": "25",
+        "actual_answer": "25",
+        "is_correct": true,
+        "response_time": 4.91,
+        "success": true
+      },
+      {
+        "task": "Решите уравнение: 2x - 5 = 11...",
+        "expected_answer": "8",
+        "actual_answer": "8",
+        "is_correct": true,
+        "response_time": 4.43,
+        "success": true
+      },
+      {
+        "task": "Периметр прямоугольника 30 см, длина 10 см. Найдит...",
+        "expected_answer": "5",
+        "actual_answer": "5",
+        "is_correct": true,
+        "response_time": 4.99,
+        "success": true
+      },
+      {
+        "task": "Найдите 0.2 от 50...",
+        "expected_answer": "10",
+        "actual_answer": "10",
+        "is_correct": true,
+        "response_time": 5.32,
+        "success": true
+      },
+      {
+        "task": "Вычислите: √144...",
+        "expected_answer": "12",
+        "actual_answer": "12",
+        "is_correct": true,
+        "response_time": 5.33,
+        "success": true
+      },
+      {
+        "task": "Решите: 5x = 45...",
+        "expected_answer": "9",
+        "actual_answer": "9",
+        "is_correct": true,
+        "response_time": 4.1,
+        "success": true
+      },
+      {
+        "task": "Объем куба 27 см³. Найдите ребро....",
+        "expected_answer": "3",
+        "actual_answer": "3",
+        "is_correct": true,
+        "response_time": 5.43,
+        "success": true
+      },
+      {
+        "task": "25% от какого числа равно 15?...",
+        "expected_answer": "60",
+        "actual_answer": "60",
+        "is_correct": true,
+        "response_time": 5.32,
+        "success": true
+      },
+      {
+        "task": "Решите уравнение: x² - 9 = 0...",
+        "expected_answer": "3,-3",
+        "actual_answer": "-3",
+        "is_correct": false,
+        "response_time": 6.55,
+        "success": true
+      },
+      {
+        "task": "В прямоугольном треугольнике катеты 3 и 4 см. Найд...",
+        "expected_answer": "5",
+        "actual_answer": "5",
+        "is_correct": true,
+        "response_time": 5.63,
+        "success": true
+      },
+      {
+        "task": "Вычислите: 0.3 × 0.4...",
+        "expected_answer": "0.12",
+        "actual_answer": "12",
+        "is_correct": false,
+        "response_time": 5.33,
+        "success": true
+      },
+      {
+        "task": "Решите систему: {x + y = 10, x - y = 2}...",
+        "expected_answer": "6,4",
+        "actual_answer": "4",
+        "is_correct": false,
+        "response_time": 6.13,
+        "success": true
+      },
+      {
+        "task": "Площадь круга с радиусом 7 см (π≈3.14)...",
+        "expected_answer": "153.86",
+        "actual_answer": "153.86",
+        "is_correct": true,
+        "response_time": 5.13,
+        "success": true
+      },
+      {
+        "task": "Найдите НОД чисел 24 и 36...",
+        "expected_answer": "12",
+        "actual_answer": "12",
+        "is_correct": true,
+        "response_time": 4.86,
+        "success": true
+      },
+      {
+        "task": "Решите уравнение: 3(x - 4) = 15...",
+        "expected_answer": "9",
+        "actual_answer": "9",
+        "is_correct": true,
+        "response_time": 5.59,
+        "success": true
+      },
+      {
+        "task": "Длина окружности радиусом 10 см (π≈3.14)...",
+        "expected_answer": "62.8",
+        "actual_answer": "62.8",
+        "is_correct": true,
+        "response_time": 5.08,
+        "success": true
+      },
+      {
+        "task": "Вычислите: 2³ × 3²...",
+        "expected_answer": "72",
+        "actual_answer": "72",
+        "is_correct": true,
+        "response_time": 4.39,
+        "success": true
+      },
+      {
+        "task": "Решите квадратное уравнение: x² - 5x + 6 = 0...",
+        "expected_answer": "2,3",
+        "actual_answer": "3",
+        "is_correct": false,
+        "response_time": 7.12,
+        "success": true
+      },
+      {
+        "task": "В равнобедренном треугольнике основание 12 см, бок...",
+        "expected_answer": "8",
+        "actual_answer": "8",
+        "is_correct": true,
+        "response_time": 6.76,
+        "success": true
+      },
+      {
+        "task": "Найдите 150% от 80...",
+        "expected_answer": "120",
+        "actual_answer": "100",
+        "is_correct": false,
+        "response_time": 5.53,
+        "success": true
+      },
+      {
+        "task": "Вычислите: log₂(32)...",
+        "expected_answer": "5",
+        "actual_answer": "5",
+        "is_correct": true,
+        "response_time": 5.12,
+        "success": true
+      },
+      {
+        "task": "Решите уравнение: |x| = 7...",
+        "expected_answer": "7,-7",
+        "actual_answer": "-7",
+        "is_correct": false,
+        "response_time": 5.43,
+        "success": true
+      },
+      {
+        "task": "Объем цилиндра с радиусом 3 см и высотой 5 см (π≈3...",
+        "expected_answer": "141.3",
+        "actual_answer": "141.3",
+        "is_correct": true,
+        "response_time": 5.02,
+        "success": true
+      },
+      {
+        "task": "Найдите НОК чисел 12 и 18...",
+        "expected_answer": "36",
+        "actual_answer": "36",
+        "is_correct": true,
+        "response_time": 6.96,
+        "success": true
+      },
+      {
+        "task": "Решите уравнение: 4x + 7 = 2x + 15...",
+        "expected_answer": "4",
+        "actual_answer": "4",
+        "is_correct": true,
+        "response_time": 4.29,
+        "success": true
+      },
+      {
+        "task": "Площадь поверхности куба с ребром 4 см...",
+        "expected_answer": "96",
+        "actual_answer": "96",
+        "is_correct": true,
+        "response_time": 6.87,
+        "success": true
+      },
+      {
+        "task": "Вычислите: sin(30°)...",
+        "expected_answer": "0.5",
+        "actual_answer": "2",
+        "is_correct": false,
+        "response_time": 9.05,
+        "success": true
+      },
+      {
+        "task": "Решите уравнение: x³ = 27...",
+        "expected_answer": "3",
+        "actual_answer": "3",
+        "is_correct": true,
+        "response_time": 4.88,
+        "success": true
+      },
+      {
+        "task": "В треугольнике стороны 5, 12, 13 см. Докажите, что...",
+        "expected_answer": "5^2+12^2=13^2",
+        "actual_answer": "4",
+        "is_correct": false,
+        "response_time": 6.86,
+        "success": true
+      },
+      {
+        "task": "Найдите производную: f(x) = 3x² + 2x - 1...",
+        "expected_answer": "6x+2",
+        "actual_answer": "2",
+        "is_correct": false,
+        "response_time": 9.42,
+        "success": true
+      },
+      {
+        "task": "Решите неравенство: 2x - 6 < 10...",
+        "expected_answer": "x<8",
+        "actual_answer": "8",
+        "is_correct": false,
+        "response_time": 4.82,
+        "success": true
+      },
+      {
+        "task": "Диагональ квадрата 10√2 см. Найдите сторону....",
+        "expected_answer": "10",
+        "actual_answer": "10",
+        "is_correct": true,
+        "response_time": 5.21,
+        "success": true
+      },
+      {
+        "task": "Вычислите: cos(60°)...",
+        "expected_answer": "0.5",
+        "actual_answer": "2",
+        "is_correct": false,
+        "response_time": 5.33,
+        "success": true
+      },
+      {
+        "task": "Решите уравнение: √x = 9...",
+        "expected_answer": "81",
+        "actual_answer": "81",
+        "is_correct": true,
+        "response_time": 5.12,
+        "success": true
+      },
+      {
+        "task": "В геометрической прогрессии b₁ = 3, q = 2. Найдите...",
+        "expected_answer": "48",
+        "actual_answer": "48",
+        "is_correct": true,
+        "response_time": 5.84,
+        "success": true
+      },
+      {
+        "task": "Интеграл ∫(3x²) dx...",
+        "expected_answer": "x^3+C",
+        "actual_answer": "3",
+        "is_correct": false,
+        "response_time": 6.19,
+        "success": true
+      }
+    ]
+  },
+  "memory": {
+    "success_rate": 100.0,
+    "details": [
+      {
+        "test": "record_task_attempt",
+        "success": true,
+        "user_id": 99999
+      },
+      {
+        "test": "get_user_statistics",
+        "success": true,
+        "total_tasks": 5
+      },
+      {
+        "test": "get_last_task",
+        "success": true
+      }
+    ]
+  },
+  "difficulty": {
+    "accuracy": 66.66666666666666,
+    "details": [
+      {
+        "user_id": 1001,
+        "original_difficulty": "средний",
+        "adapted_difficulty": "hard",
+        "expected_adjustment": "увеличить",
+        "is_correct": true
+      },
+      {
+        "user_id": 1002,
+        "original_difficulty": "средний",
+        "adapted_difficulty": "easy",
+        "expected_adjustment": "уменьшить",
+        "is_correct": true
+      },
+      {
+        "user_id": 1003,
+        "original_difficulty": "средний",
+        "adapted_difficulty": "medium",
+        "expected_adjustment": "оставить",
+        "is_correct": false
+      }
+    ]
+  }
+}
